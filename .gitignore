@@ -1,0 +1,17 @@
+/build/
+/bundle/
+/windows/Release.g.cs
+*.apk
+*.jks
+*.keystore
+*.idsig
+*.exe
+*.dpapi
+*.log
+*.env
+.env*
+*.pem
+*.p12
+*.key
+*.zip
+__pycache__/

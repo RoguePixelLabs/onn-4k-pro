@@ -1,0 +1,3 @@
+package local.pitv;
+import android.app.*;import android.os.*;import android.content.*;import android.widget.*;
+public class RemoteButtonsActivity extends Activity {public void onCreate(Bundle b){super.onCreate(b);new TvMenu(this).setTitle("Remote buttons").setMessage("Home opens "+HomeScreen.displayName(this)+". Select the gear for device settings or hold OK on the gear for "+HomeScreen.displayName(this)+" settings. In Live TV, press OK for channel information, then Down for playback controls.").setPositiveButton("Device settings",(d,w)->{startActivity(new Intent(android.provider.Settings.ACTION_SETTINGS));finish();}).setNegativeButton("Close",(d,w)->finish()).setOnCancelListener(d->finish()).show();}}
